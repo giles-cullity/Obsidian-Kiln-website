@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: .\https:\giles-cullity.pages.dev\sitemap.xml
+Sitemap: .\https:\giles-cullity.gilescullity.workers.dev\sitemap.xml

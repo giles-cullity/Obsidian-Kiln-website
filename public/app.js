@@ -110,8 +110,8 @@ window.changeGiscusTheme = function () {
   // Now 'target' holds the correct theme name ("dark" or "light")
   const themeUrl =
     target === "dark"
-      ? "https://giles-cullity.pages.dev/giscus-theme-dark.css"
-      : "https://giles-cullity.pages.dev/giscus-theme-light.css";
+      ? "https://giles-cullity.gilescullity.workers.dev/giscus-theme-dark.css"
+      : "https://giles-cullity.gilescullity.workers.dev/giscus-theme-light.css";
 
   iframe.contentWindow.postMessage(
     {

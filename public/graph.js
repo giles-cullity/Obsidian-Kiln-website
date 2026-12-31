@@ -1,7 +1,7 @@
 // Interactive force-directed graph visualization using force-graph library. @feature:graph
 (function () {
   // 1. Define Base URL globally for the script (Removing trailing slash if present)
-  const BASE_URL = "https://giles-cullity.pages.dev".replace(/\/$/, "");
+  const BASE_URL = "https://giles-cullity.gilescullity.workers.dev".replace(/\/$/, "");
 
   // Cache the data promise to prevent re-fetching on every HTMX navigation
   let graphDataPromise = null;

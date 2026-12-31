@@ -1,6 +1,6 @@
 // @feature:search Client-side full-text search with inverted index and modal overlay results.
 (function () {
-  var BASE_URL = "https://giles-cullity.pages.dev";
+  var BASE_URL = "https://giles-cullity.gilescullity.workers.dev";
   var MAX_RESULTS = 15;
   var SNIPPET_LEN = 120;
 
