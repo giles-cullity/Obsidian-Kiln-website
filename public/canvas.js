@@ -542,7 +542,6 @@ window.JsonCanvasRenderer = class JsonCanvasRenderer {
       var h = a.getAttribute('href') || '';
       if (!a.closest('.node').querySelector('.is-note') && /[^-\/]canvas$/.test(h)) {
         a.setAttribute('href', h.replace(/([^-\/])canvas$/, '$1'));
-        a.setAttribute('target', '_self');
       }
       a.textContent = a.textContent.split('/').pop().replace(/\.(md|canvas)$/, '');
       a.dataset.t = '1';

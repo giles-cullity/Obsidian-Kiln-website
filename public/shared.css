@@ -1284,3 +1284,8 @@ path.edge[stroke="#1f5fff"]{stroke:#1f5fff}
   overflow-wrap: anywhere !important; display: block !important;
 }
 .note-meta-bar { display: none !important; }
+a[data-t] {
+  font-family: 'Inter', sans-serif !important;
+  font-weight: 600 !important;
+  font-size: 1.1em !important;
+}
